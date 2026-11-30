@@ -1,0 +1,1 @@
+Marino Vulas verzija 1.0
